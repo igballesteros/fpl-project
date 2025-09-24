@@ -1,0 +1,15 @@
+{
+  "gameweek": 6,
+  "fixtures": {
+    "BRE": { "opponent": "MUN", "home_away": "H", "difficulty": 3 },
+    "CHE": { "opponent": "BHA", "home_away": "H", "difficulty": 2 },
+    "CRY": { "opponent": "LIV", "home_away": "H", "difficulty": 4 },
+    "LEE": { "opponent": "BOU", "home_away": "H", "difficulty": 3 },
+    "MCI": { "opponent": "BUR", "home_away": "H", "difficulty": 1 },
+    "NFO": { "opponent": "SUN", "home_away": "H", "difficulty": 3 },
+    "TOT": { "opponent": "WOL", "home_away": "H", "difficulty": 1 },
+    "AVL": { "opponent": "FUL", "home_away": "H", "difficulty": 2 },
+    "NEW": { "opponent": "ARS", "home_away": "H", "difficulty": 4 },
+    "EVE": { "opponent": "WHU", "home_away": "H", "difficulty": 2 }
+  }
+}
